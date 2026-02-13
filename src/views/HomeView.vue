@@ -7,12 +7,20 @@
 
 <script>
 // @ is an alias to /src
+import ConsultarToken from '@/components/ConsultarToken.vue';
+import GuardarVehiculo from '@/components/GuardarVehiculo.vue';
 import HelloWorld from '@/components/HelloWorld.vue'
+import ListarVehiculos from '@/components/ListarVehiculos.vue';
+import Vehiculo from '@/components/Vehiculo.vue';
 
 export default {
   name: 'HomeView',
   components: {
-    HelloWorld
+    HelloWorld, 
+    ConsultarToken, 
+    GuardarVehiculo, 
+    ListarVehiculos, 
+    Vehiculo
   }
 }
 </script>
